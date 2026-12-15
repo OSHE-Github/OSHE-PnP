@@ -192,3 +192,12 @@
   max-width: 480px;
   width: 100%;
 }
+
+/* Left sidebar: a section inside a tab (3. Frame and Motion, Project) gets no extra gap above
+   and below, a normal-weight title, and its pages indented under it, so it lines up with the
+   plain pages around it. */
+@media screen and (min-width: 76.25em) {
+  .md-nav__item--section .md-nav__item--section { margin: 0; }
+  .md-nav__item--section .md-nav__item--section > .md-nav__link { font-weight: 400; }
+  .md-nav__item--section .md-nav__item--section > .md-nav { margin-left: 0; padding-left: .6rem; }
+}
