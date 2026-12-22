@@ -6,8 +6,11 @@
 | `mkdocs.yml` | site settings: navigation (page order), theme, colours, extensions |
 | `requirements-docs.txt` | what's needed to build the site |
 | [`samples/`](samples) | curated real outputs from the acceptance runs (camera photos, report CSVs); see its README |
-| `oshe-pnp-docs/` | the **old** hand-written HTML site (superseded on 2026-11-18, kept for reference) |
+| [`ABET Capstone Checklist.pdf`](ABET%20Capstone%20Checklist.pdf) | the project report checklist for ABET accreditation (ENT 4950/60) |
 | `site/` | build output, not in git |
+
+The old hand-written HTML site (superseded on 2026-11-18) is in
+[`Archive/oshe-pnp-docs`](../Archive/oshe-pnp-docs).
 
 The pages read fine on GitHub too, but the site adds search, navigation, the results videos and
 the theme.

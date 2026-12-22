@@ -55,7 +55,7 @@ under the same licenses.
 
 | Used | From | License |
 |---|---|---|
-| Toolhead design basis | LumenPnP by Opulo | see Opulo's LumenPnP repository (compatibility with CERN-OHL-S being checked) |
+| Toolhead design basis | [LumenPnP](https://github.com/opulo-inc/lumenpnp) by Opulo, modified by us | **CERN-OHL-W v2**; our version is released under CERN-OHL-S v2, which section 8.3 of that licence allows when all the components are available (they are in our [Bill of Materials](../build/bom.md#toolhead)) |
 | Feeder | [0816 SMT feeder by mgrl](https://docs.mgrl.de/maschine:pickandplace:feeder:0816feeder), via the [low-profile worm-gear remix](https://makerworld.com/en/models/778189-0816-low-profile-worm-gear-feeder-pick-and-place) by [Hermida](https://makerworld.com/en/@ihermida) on MakerWorld, modified by us | **CC BY-NC 4.0** (non-commercial), the licence of both the original and the remix; our modifications use the same licence |
 | Wiring harness ends (PUG mounts) | remixed from [PUG: Parametric Umbilical Gland](https://www.printables.com/model/378567-pug-parametric-umbilical-gland) on Printables | **GPL-3.0**; our remixes use the same licence |
 | CoreXY layout | inspired by Voron 2.3 (no parts copied) | GPL-3.0 |

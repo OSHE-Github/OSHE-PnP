@@ -39,9 +39,13 @@ has been tried: [Start Here](../start-here.md#open-problems).
 
 ## Machine
 - **Software emergency stop only** (see [Safety](safety.md)).
+- **Speed not re-measured since November.** The ~511 parts per hour came from the November settings;
+  the current ones are slower and gentler ([Speed Settings](../guides/speed.md)).
 - **Noise**: the compressor and the venturi exhaust are loud; the sound level has not been measured
   yet. Wear hearing protection for long runs.
 - The Pi 4 has 1 GB of memory: large installs must be done over SSH with the touchscreen stopped.
+- **All four USB ports are in use**, so loading a job from an SD card or USB stick means borrowing a
+  camera's port ([Load Jobs](../operate/load-jobs.md#getting-a-free-usb-port)).
 - Moonraker accepts commands from the whole local network without a login.
 - No measured long-term (multi-hour) run yet; the longest recorded run is four 23-part jobs back to
   back.

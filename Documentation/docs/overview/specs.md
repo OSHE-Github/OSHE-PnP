@@ -5,6 +5,7 @@
 | | V3 |
 |---|---|
 | Motion | CoreXY (Voron-inspired), sensorless homing, refined by visual homing on a datum dot |
+| Size | about **450 mm wide x 575 mm deep x 340 mm high**; about 590 mm wide with the touchscreen on the right. Taken from the CAD model, which leaves out the feeders, reel holder and cables: allow extra room in front |
 | Travel | X 0 - 235 mm, Y 0 - 343 mm, Z 0 - 51 mm |
 | Staging area | about 210 x 210 mm |
 | Largest PCB | about 210 x 90 mm (the up camera, datum, reject bin and mounts take the rest of the plate) |
@@ -19,11 +20,9 @@
 | Interface | 5" touchscreen (KlipperScreen), Mainsail in a browser |
 | Identification | OSHE logo and open-source hardware logo on the machine; project and files at [oshe.io](https://oshe.io) and [GitHub](https://github.com/OSHE-Github/OSHE-PnP) |
 | Job input | KiCad `.kicad_pcb` -> pnpslice -> `.job.json`, loaded over the network or from SD card / USB stick |
+| Power | 24 V supply (from the Ender 3) for the Octopus; Mean Well LRS-50-5 (5 V, 10 A) for the Pi, servos, frame LEDs and up-camera ring; mains in through a fused AC inlet |
 
-| Power | 24 V supply (from the Ender 3) for the Octopus; Mean Well LRS-50-5 (5 V, 10 A) for the Pi, servos and frame LEDs; mains in through a fused AC inlet |
-
-!!! warning "Ongoing"
-    The machine's footprint (width x depth x height) is still to be measured and added.
+![Render of the V3 from its CAD model](../assets/render.jpg){ width="640" }
 
 ## Performance (acceptance runs, 2026-11-18)
 
@@ -34,5 +33,8 @@
 | Vision pass/fail correct | 95 % | 100 % of 193 up-camera and 138 board-check decisions |
 | Placement error | - | mean 0.075 - 0.094 mm, worst 0.229 mm |
 | Operation without a laptop | yes | job loaded from SD/USB and run from the touchscreen |
+
+The speed was measured with the November settings. Since December the machine runs gentler, slower
+picks and places ([Speed Settings](../guides/speed.md)), and no full run was timed with them.
 
 Details: [Results](../testing/results.md).

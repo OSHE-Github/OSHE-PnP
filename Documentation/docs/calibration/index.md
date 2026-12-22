@@ -25,7 +25,7 @@ All commands run on the Pi from `~/OSHE-PnP/Software/pnpvision` as
 After that, the board is found automatically before every job ([Run a Job](../operate/run-a-job.md)).
 If anything gets bumped later, use the [Recovery Check](recovery.md).
 
-## Measured on the prototype (2026-11-17)
+## Measured on our machine (2026-11-17)
 
 | Value | Result |
 |---|---|

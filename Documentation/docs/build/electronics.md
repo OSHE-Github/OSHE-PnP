@@ -45,6 +45,16 @@ mains and 24 V, thinner wire for signals, ferrules.
 
 ## Wiring
 
+### Diagram
+
+[![Wiring diagram: power, USB and signal connections between the supplies, Octopus Pro, Raspberry Pi, Arduino Uno and every device](../assets/wiring/wiring-diagram.svg)](../assets/wiring/wiring-diagram.svg)
+
+Click it to open it full size. Driver pins are listed as step / dir / enable. It was drawn from the
+[pin map](#pin-map) and the steps below, not traced on the machine, so check each connection as you
+wire it.
+
+### Step by step
+
 ![The wired electronics under the staging plate](../assets/wiring/wiring-02.jpg){ width="560" }
 
 **1. Mains to the supplies.** Connect live, neutral and earth from the AC inlet to a distribution
@@ -58,7 +68,8 @@ supply and the 5 V supply. Use **18 AWG** wire, and double-check every terminal.
 ![24 V from the supply to the Octopus](../assets/wiring/wiring-04.jpg){ width="560" }
 
 **3. 5 V distribution.** Connect the 5 V supply to two 5-way WAGOs, and from there to the
-Raspberry Pi, the feeder servos (and peel motors) and the frame LEDs. Join this 5 V ground to an
+Raspberry Pi, the feeder servos (and peel motors), the frame LEDs and the up-camera ring (not the
+Uno's 5 V pin). Join this 5 V ground to an
 Uno GND pin (see the rules below).
 
 ![5 V from the supply to the WAGOs and on to the Pi, servos and frame LEDs](../assets/wiring/wiring-05.jpg){ width="560" }
@@ -92,7 +103,7 @@ The Uno is powered over that USB cable.
 | Solenoid valve (TAILONZ 3V210-08, **12 V**) | vacuum on/off | Octopus **FAN2**, header jumper set to **12 V** |
 | 24 V supply | power for the Octopus | Octopus power input |
 | Fuses | mains: the fuse in the AC inlet; 24 V: the **15 A** blade fuses on the Octopus Pro's power inputs | AC inlet; Octopus |
-| 5 V supply (Mean Well LRS-50-5) | Raspberry Pi, feeder servos and peel motors, frame LEDs | Pi 5 V input, servo 5 V rail, LED strips (the Uno is powered over USB from the Pi) |
+| 5 V supply (Mean Well LRS-50-5) | Raspberry Pi, feeder servos and peel motors, frame LEDs, up-camera ring | Pi 5 V input, servo 5 V rail, LED strips, up-camera ring (the Uno is powered over USB from the Pi) |
 
 ## Pin map
 
@@ -140,11 +151,11 @@ All TMC5160s share software SPI: SCLK PA5, MOSI PA7, MISO PA6.
 - **LED noise:** an LED data line next to stepper wires picked up noise and made the down light
   flicker purple, which darkens white features for the camera. Twist a ground wire with the data
   wire, add a 220 - 470 Ω series resistor and a 100 - 1000 µF capacitor across the LED supply.
-- **USB:** the Pi's four ports are all in use: both cameras, the Uno and the Octopus. To
-  [load a job from an SD card](../operate/load-jobs.md) you need a USB card reader, and so a USB hub:
-  temporarily move one **camera** onto the hub with the reader, never the Octopus or the Uno, so a
-  hub problem can't drop the Klipper link. Loading jobs is safe even if a camera drops out, but no
-  job can run without both cameras: if one drops, do a
+- **USB:** the Pi's four ports are all in use: both cameras, the Uno and the Octopus. To load a
+  job from an SD card or USB stick, borrow a camera's port with the machine switched off
+  ([Getting a free USB port](../operate/load-jobs.md#getting-a-free-usb-port)). Don't use a hub: the
+  powered one we tried didn't work reliably, and a hub problem on the Octopus or the Uno would drop
+  the Klipper link. No job can run without both cameras: if one drops, do a
   [full restart](../help/troubleshooting.md#a-camera-shows-no-signal) before starting a job.
   Cameras are found by ID, so they can move ports.
 - **Power:** mains is fused at the AC inlet, and the 24 V inputs by the Octopus Pro's plug-in blade fuses (our board came with them fitted; the BIQU listing says the H723 version may ship without, so check yours). Don't split leads with tape: use a lever connector, ferrules or

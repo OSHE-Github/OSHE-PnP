@@ -2,7 +2,7 @@
 
 Working notes for the build documentation: every step a builder has to run on **their own**
 machine, in order, and when to redo it. Commands run on the Pi from `Software/pnpvision`
-with `~/venv-pnp/bin/python -m pnpvision ...`. Status reflects the OSHE-PnP prototype.
+with `~/venv-pnp/bin/python -m pnpvision ...`. Status reflects the team's own machine.
 
 | # | Step | Command / tool | Why it is per machine | Redo when | Status |
 |---|---|---|---|---|---|

@@ -27,13 +27,13 @@ are complete, and the machine meets its specifications with **0603 and 0805** pa
 jobs from its touchscreen. Smaller parts (0402) and other packages need more testing, and the tape
 feeders are the least reliable part. The full build guide (frame, toolhead, wiring, pneumatics, panels, feeders), the bill of
 materials and the CAD are written and released as [v3.0](https://github.com/OSHE-Github/OSHE-PnP/releases/tag/v3.0);
-what's left is in [What's still missing](#-whats-still-missing).
+what a future team could pick up is in [Known gaps](#-known-gaps).
 
 ### 🛠️ What V3 does (acceptance runs, 2026-11-18)
 
 | | Result |
 |---|---|
-| **Speed** | ~**511 parts per hour** on average over four 23-part runs (best 527); target 500 |
+| **Speed** | ~**511 parts per hour** on average over four 23-part runs (best 527); target 500. Measured with the November settings; the gentler December settings are slower and were never timed over a full run |
 | **Picks from tape** | **97.9 %** (92 of 94, 0603 resistors); target 95 % |
 | **Placement accuracy** | mean error **0.075 - 0.094 mm** per board, worst 0.229 mm |
 | **Vision** | every part checked on the nozzle by the up camera (size, angle, on its side, upside down) and corrected before placing; the down camera finds the board from its own pads (no fiducials needed) and checks placed parts; all 193 + 138 decisions judged correct by hand |
@@ -79,7 +79,7 @@ Full numbers, plots and the test procedure: `Documentation/docs/testing/`.
 | [`Software/Legacy-Marlin/`](Software/Legacy-Marlin) | old V1 firmware, not used by V3 |
 | [`Documentation/`](Documentation) | the documentation site (`docs/`) and sample machine outputs (`samples/`) |
 | [`Media/`](Media) | photos, renders, videos |
-| [`Archive/`](Archive) | earlier tools and the obsolete Nano feeder firmware; the camera-calibration tool in there is still used by V3 |
+| [`Archive/`](Archive) | earlier tools, the old HTML docs site and the obsolete Nano feeder firmware; the camera-calibration tool in there is still used by V3 |
 
 <div align="center">
 
@@ -102,10 +102,14 @@ Full numbers, plots and the test procedure: `Documentation/docs/testing/`.
 Questions, ideas and other OSHE projects: **[oshe.io](https://oshe.io)** and the
 [OSHE GitHub](https://github.com/OSHE-Github).
 
-## 🚧 What's still missing
+## 🚧 Known gaps
 
-- A formal wiring diagram (the wiring guide is photo-based) and wire gauges throughout
-- Fastener prices in the bill of materials, and the machine's measured footprint
+The project ended in this state in December 2026. For whoever builds or continues it:
+
+- Not recorded: fastener prices, wire lengths, and the exact software versions on our Pi
+- No timed run with the final, gentler settings (the 511 parts per hour are from November)
+- The cause of the cameras dropping off USB while feeder F1 was working
+- A correction for parts turned by 45°, which landed about 4 - 5° short
 - Reliable 0402 feeding, and our feeder F1 (out of service: its servo failed); the feeders are the
   weakest part of V3 ([Known Limitations](Documentation/docs/overview/limitations.md))
 - A long (multi-hour) test run
@@ -144,7 +148,9 @@ All source code, firmware, scripts, and configuration files anywhere in this rep
 The firmware in `/Software/Legacy-Marlin` is based on [Marlin](https://github.com/MarlinFirmware/Marlin) (© Marlin Firmware contributors, GPL v3). Our modifications to it are also released under GPL v3.
 
 ### LICENSE-HARDWARE (CERN-OHL-S v2)
-All hardware design files and documentation anywhere in this repository, including `/CAD`, `/BOMs`, hardware in `/Archive`, and this README, are licensed under the [CERN Open Hardware Licence Version 2 – Strongly Reciprocal](LICENSE-HARDWARE), **except the two exceptions below**.
+All hardware design files anywhere in this repository, including `/CAD`, `/BOMs` and hardware in `/Archive`, are licensed under the [CERN Open Hardware Licence Version 2 – Strongly Reciprocal](LICENSE-HARDWARE), **except the two exceptions below**.
+
+The toolhead is based on the LumenPnP by Opulo, which is licensed under CERN-OHL-W v2. That licence lets us release our version under CERN-OHL-S v2: see the [toolhead notice](CAD/V3-Active/Toolhead/NOTICE.md).
 
 ### Exception: the tape feeder (CC BY-NC 4.0, non-commercial)
 The tape feeder in [`/CAD/V3-Active/Feeder/Modified 0816 Feeder`](CAD/V3-Active/Feeder/Modified%200816%20Feeder) is **not** covered by CERN-OHL-S. It is our modification of the [0816 SMT feeder by mgrl](https://docs.mgrl.de/maschine:pickandplace:feeder:0816feeder), via the [low-profile worm-gear remix by Hermida](https://makerworld.com/en/models/778189-0816-low-profile-worm-gear-feeder-pick-and-place) ([Hermida on MakerWorld](https://makerworld.com/en/@ihermida)), and keeps their licence: [Creative Commons Attribution-NonCommercial 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0). You may use, change and share it, with credit, but **not for commercial purposes**. The rest of the machine does not depend on this feeder: it can drive other feeder designs, so a commercial build only needs a different feeder. See the folder's [LICENSE](CAD/V3-Active/Feeder/Modified%200816%20Feeder/LICENSE.md).
@@ -152,12 +158,12 @@ The tape feeder in [`/CAD/V3-Active/Feeder/Modified 0816 Feeder`](CAD/V3-Active/
 ### Exception: the PUG cable mounts (GPL v3)
 The wiring-harness mounts `CAD/V3-Active/Toolhead/PUG Mount 1`, `PUG Mount 2` and `CAD/V3-Active/Electrical/Misc/Frame PUG 1`, `Frame PUG 2` are remixed from [PUG: Parametric Umbilical Gland](https://www.printables.com/model/378567-pug-parametric-umbilical-gland) on Printables, which is licensed under the [GNU General Public License v3.0](LICENSE-SOFTWARE). Our remixes keep that licence. Commercial use is allowed; shared changes must stay under GPL v3.
 
-### Media (CC BY-SA 4.0)
-Photos, renders, and other images, including everything in `/Media`, are licensed under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+### Documentation and media (CC BY-SA 4.0)
+The documentation (everything in `/Documentation`, this README and the other README files), and photos, renders and other images, including everything in `/Media`, are licensed under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 Any file not clearly covered above falls under CERN-OHL-S v2.
 
 ---
 *Developed under the Michigan Technological University Open Source Hardware Enterprise ([oshe.io](https://oshe.io)).*
 
-*ABET Accrediting: [Checklist](https://docs.google.com/document/d/1hHnjDPqjZ3jRmd8Yd_ip3oN7XcyjQFGSi8Tkr0fagdQ/edit?usp=sharing)*
+*ABET accreditation: [Capstone project checklist (PDF)](Documentation/ABET%20Capstone%20Checklist.pdf)*

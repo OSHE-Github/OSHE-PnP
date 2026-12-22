@@ -32,9 +32,15 @@ It needs two taps so it can't be hit by accident.
     the operator's position. Keep the compressor away from where people stand, and fit a silencer
     (muffler) on the venturi's exhaust port.
 
-## Hazards and how they are handled
+## Safety standards used
 
-Approach: ISO 12100 style. For each hazard, first design it out, then guard or limit it, then warn.
+- **OSHE's own quality standards**, written by the project's faculty advisor, are the main safety
+  reference for V3 (Fall 2026).
+- **ISO 12100** (machine safety: risk assessment and risk reduction) was the reference in an earlier
+  semester. Its order of steps still shapes the table below: first design a hazard out, then guard or
+  limit it, then warn.
+
+## Hazards and how they are handled
 
 | Hazard | Where | Mitigation |
 |---|---|---|

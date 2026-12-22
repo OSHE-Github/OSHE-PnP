@@ -19,6 +19,9 @@ Final acceptance runs, 2026-11-18. Procedure and conditions: [Acceptance Tests](
 <figcaption>Part of an acceptance run at real speed.</figcaption>
 </figure>
 
+These runs used the November settings. The current ones are slower and gentler
+([Speed Settings](../guides/speed.md)), so expect fewer parts per hour today.
+
 ## Runs
 
 | Run | Placed | Picks | s/part | CPH | Rejects | Board check | Mean error | Worst |

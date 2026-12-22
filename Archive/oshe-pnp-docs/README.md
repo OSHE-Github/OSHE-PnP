@@ -2,7 +2,7 @@
 
 > **Superseded (2026-11-18):** the current documentation is the MkDocs site in
 > `Documentation/docs/` (config `Documentation/mkdocs.yml`). Its content was carried over and
-> updated from these pages; this folder is kept for reference until the team decides to remove it.
+> updated from these pages; this folder was moved to `Archive/` on 2026-12-22 and is kept for reference only.
 
 Plain static HTML. Open `index.html` in a browser, or host the folder anywhere (GitHub Pages works).
 

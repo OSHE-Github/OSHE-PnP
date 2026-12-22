@@ -9,9 +9,9 @@ Everything you buy to build one V3 machine, plus filament and tools. Printed par
   Prices change: treat them as a guide.
 - Links are examples of where the team bought each part. Any part with the same specification works.
 
-!!! warning "Ongoing"
-    The toolhead and wiring guides are still being written, so a few of their parts (USB hub,
-    wire and connectors) are not listed yet, and some prices are missing.
+!!! note "What isn't priced"
+    The screws, nuts and washers came from many places, much of it from university labs, so there is no
+    price for them. A few other prices and the length of wire a machine uses weren't recorded.
 
 ## Cost
 
@@ -22,7 +22,7 @@ Everything you buy to build one V3 machine, plus filament and tools. Printed par
 | Aluminium extrusion | about $120 new ([buying options](#aluminium-extrusion)); mostly free with a donor Ender 3 |
 | Filament | about $70 to $90: at least 3 rolls of PLA and 1 of PETG, plus 1 of TPU for the optional feet (see [Filament](#filament)) |
 | Air compressor (not included; see [Pneumatics](#pneumatics)) | about $126 to $139 |
-| Fasteners | T-nuts about $24 (100 M3 + 50 M5); screws, nuts and washers not priced yet |
+| Fasteners | T-nuts about $24 (100 M3 + 50 M5); screws, nuts and washers not priced (mixed sources, much of it from university labs) |
 
 !!! tip "Start from an Ender 3"
     A scrap Ender 3 gives about 75 % of the aluminium extrusion, the 24 V power supply and the
@@ -55,10 +55,29 @@ Everything you buy to build one V3 machine, plus filament and tools. Printed par
 | 1 | 24 V power supply | salvaged (est. $30) | from an Ender 3 |
 | 1 | AC power inlet (fits the back panel cutout) | salvaged | from the Ender 3 power supply |
 | 3 + 2 | **WAGO 221** lever connectors: 3 x 3-way (mains), 2 x 5-way (5 V) | about $9 and $10.50 per 10-pack | any hardware store, e.g. [3-way](https://www.homedepot.com/p/WAGO-221-Series-Lever-Nuts-3-Conductor-Wire-Splicing-Connector-24-12-AWG-10-Piece-221-413K006-000/334555570), [5-way](https://www.homedepot.com/p/WAGO-221-Series-Lever-Nuts-5-Conductor-Wire-Splicing-Connector-24-12-AWG-10-Piece-221-415K006-000/334555610) (ours were donated) |
-| 1 | **Mean Well LRS-50-5** (5 V, 10 A): Raspberry Pi, feeder servos and peel motors, frame LEDs | $18.50 | |
+| 1 | **Mean Well LRS-50-5** (5 V, 10 A): Raspberry Pi, feeder servos and peel motors, frame LEDs, up-camera ring | $18.50 | |
 | 1 | **Arduino Uno R3**: second Klipper MCU (feeder servos, lights); powered over USB from the Pi | | |
 | 1 | Down camera: **Arducam 12MP USB**, M12 manual-focus lens | $59.99 | [Amazon](https://a.co/d/09Hs0OEY) |
 | 1 | Up camera: **InnoMaker U20CAM-720P**, USB 2.0 UVC, 120° | $15.99 | [Amazon](https://a.co/d/0aNI2xKb) |
+
+## Wire, cables and connectors
+
+What the wiring steps use ([Electronics and Wiring](electronics.md), [Toolhead](toolhead.md)).
+Lengths and prices weren't recorded.
+
+| Qty | Part | Use |
+|---|---|---|
+| | **18 AWG** stranded wire | mains to both supplies, 24 V to the Octopus |
+| | **22 or 24 AWG** stranded wire | toolhead LEDs, feeder servos and motors, LED data |
+| | Wire ferrules | power supply and screw terminals |
+| | Dupont (2.54 mm) and JST crimp terminals and housings | board, stepper and LED plugs |
+| 1 | USB-C cable | Octopus Pro to the Pi |
+| 1 | USB-B cable | Arduino Uno to the Pi |
+| 1 per LED line | 220 - 470 Ω resistor and 100 - 1000 µF capacitor | against [LED noise](electronics.md#wiring-rules-we-learned) |
+| 1 | USB stick, or SD card and USB card reader | [loading jobs](../operate/load-jobs.md) without a network |
+
+The WAGO connectors are in the table above and the Molex plug for the rotation motor is under
+[Toolhead](#toolhead). No USB hub is needed.
 
 ## Lights
 
@@ -198,7 +217,6 @@ each one goes.
 | 4 | M2.5 hex nut | |
 | 29 | M5 washer | (+ a few spare to shim the toolhead Z idler) |
 | 2 | M3 washer | |
-
 | 20 | M5 T-nut, 20-series, spring-loaded (self-aligning) | motor mounts 8, XY joints 8, touchscreen arm 4. About $6.99 for 50 ([Amazon](https://a.co/d/0hFR1k8B)) |
 | ~84 | M3 T-nut, 20-series, spring-loaded (self-aligning) | rails ~26, staging plate 26, side and back panels 16, electronics mounts 16. About $16.99 for 100 ([Amazon](https://a.co/d/04vKQjJW)) |
 | 3 | T-nut and screw | one per feeder, on the front rail |

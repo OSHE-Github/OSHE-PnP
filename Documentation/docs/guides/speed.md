@@ -1,7 +1,7 @@
 # Speed Settings
 
 The settings that took the machine from about 46 s per part (first run, 11-14) to about 7 s
-(~511 parts per hour, 11-18). All are in `Software/pnpvision/config.toml` unless noted.
+(~511 parts per hour, 11-18), as they are set now. All are in `Software/pnpvision/config.toml` unless noted.
 
 | Setting | Value | What it does | Notes |
 |---|---|---|---|
@@ -15,7 +15,12 @@ The settings that took the machine from about 46 s per part (first run, 11-14) t
 | rotation (`printer.cfg [manual_stepper stepper_r]`) | 360 °/s, 3000 °/s² | nozzle turn speed | |
 | feeder stroke (`pnp_feeders.cfg`) | 400 ms out / 400 ms back | | faster or ramped strokes bounced parts out |
 
-## Where the time goes now
+!!! note "The current settings are slower than the 511 parts per hour runs"
+    The Z touch and lift speed and the vacuum and release waits were made gentler in December. The two
+    waits alone add about 0.45 s to every part. No full run was timed with them: to get a
+    figure for your machine, run `Test PCB-top-0603` and read the parts per hour at the end.
+
+## Where the time went (November runs)
 
 ![Cycle time phases](../assets/results/3_cycle_phases.png)
 

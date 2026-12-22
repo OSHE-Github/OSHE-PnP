@@ -26,7 +26,7 @@ With every version of the machine, certain hardware features are not required fo
 * **/V1-Legacy**: Baseline Ender 3 conversion (Fall 2025).
 * **/V2-Legacy**: Klipper-integrated version with roller axes and a printed toolhead (Spring 2026).
 * **/V3-Active**: The most up to date, Klipper based PnP, now with a CoreXY system and improved toolhead with vision validation system . The final iteration of the Michigan Tech student led project (Fall 2026). Note that V3 also features an air compressor compared to V2's diaphragm pump.
-* `Ender-3-Full-Assembly.step`: Included as a reference model for Ender 3 3D printer, which we used to design around for aluminum extrusion and electrical hardware.
+* `Ender 3 Full Assembly.step`: Included as a reference model for Ender 3 3D printer, which we used to design around for aluminum extrusion and electrical hardware.
 
 ## Design Environment
 * Autodesk Fusion 360, SolidWorks, OnShape and Autodesk Inventor were used for modeling and integration of our Pick and Place.
@@ -91,12 +91,14 @@ toolhead, electronics, panels, feeders, reel holder).
 We utilize and build upon the work of the open-source community:
 * **PUG (Parametric Umbilical Gland):** the harness end mounts (`/V3-Active/Toolhead/PUG Mount 1, 2` and `/V3-Active/Electrical/Misc/Frame PUG 1, 2`) are remixed from [PUG: Parametric Umbilical Gland](https://www.printables.com/model/378567-pug-parametric-umbilical-gland) on Printables. A PUG grips each end of the toolhead wiring harness for strain relief and a little springiness.
     * **Licence: GPL-3.0** (the original's licence; full text in `LICENSE-SOFTWARE`). These four files are an exception to CERN-OHL-S.
+* **LumenPnP:** the V3 toolhead (`/V3-Active/Toolhead`) is based on the [LumenPnP](https://github.com/opulo-inc/lumenpnp) by **Opulo**.
+    * **Licence:** the LumenPnP hardware is CERN-OHL-W v2; our modified toolhead is released under CERN-OHL-S v2, as that licence allows. See [`Toolhead/NOTICE.md`](V3-Active/Toolhead/NOTICE.md).
 * **Push-Pull Feeder:** Designed by **Mark Maker**.
     * [Push-Pull Feeder Repository](https://github.com/markmaker/PushPullFeeder)
     * Our implementation includes optimization for use with 4040 v-slotted aluminum extrusion (commonly found on Ender 3), found in `/V2-Legacy/PushPullFeeder`.
     * We found our modified feeder is pretty unreliable, and in our testing, we struggled to have it operate consistently with our current modifications to work with 40-wide extrusion.
 * **0816 SMT Automatic Feeder:** the original design is by **mgrl** ([mgrl.de](https://docs.mgrl.de/maschine:pickandplace:feeder:0816feeder)).
-    * **Licence: CC BY-NC 4.0 (non-commercial).** The feeder files in `/V3-Active/Feeder/Modified 0816 Feeder` keep this licence; they are the one exception to CERN-OHL-S in this repository. See that folder's `LICENSE.md`.
+    * **Licence: CC BY-NC 4.0 (non-commercial).** The feeder files in `/V3-Active/Feeder/Modified 0816 Feeder` keep this licence; they are one of the two exceptions to CERN-OHL-S in this repository (the other is the PUG mounts above). See that folder's `LICENSE.md`.
     * We started from the **low-profile worm-gear** remix of it by **Hermida** on MakerWorld ([@ihermida](https://makerworld.com/en/@ihermida), CC BY-NC 4.0; link below) and modified that further to fit the standard fasteners we had on hand (`/V3-Active/Feeder`).
     * [Original 0816 Website](https://docs.mgrl.de/maschine:pickandplace:feeder:0816feeder)
     * [0816 Low-Profile Worm Gear Feeder (pick and place)](https://makerworld.com/en/models/778189-0816-low-profile-worm-gear-feeder-pick-and-place#profileId-714997)

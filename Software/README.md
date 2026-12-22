@@ -54,7 +54,7 @@ The obsolete Arduino Nano feeder firmware (replaced by Klipper servos on the Uno
 | Vacuum (compressor, valve, venturi) | ✅ working |
 | Feeders | ✅ F2 (0805) and F3 (0603) working; F1 out of service on our machine (servo failed); 0402 feeding not reliable |
 | Camera check before every job (no job starts on NO SIGNAL) | ✅ working |
-| Job runner, retries, reject bin, event log, reports | ✅ working: 97.9 % picks, ~511 parts/hour |
+| Job runner, retries, reject bin, event log, reports | ✅ working: 97.9 % picks, ~511 parts/hour (November settings) |
 | Touchscreen Job page, SD/USB job loading, emergency stop | ✅ working |
 | Slicer (KiCad -> job), Windows app, dry-run G-code | ✅ working |
 
