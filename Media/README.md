@@ -12,7 +12,8 @@ Photos, renders and videos of the OSHE Pick and Place. Licensed CC BY-SA 4.0.
 | **From above, real speed** | ![V3 from above](../Documentation/docs/assets/media/top-down.gif) | `Documentation/docs/assets/media/top-down.gif` (9 s); full clip `top-down.mp4` (18 s) |
 | **Close up, real speed** | - | `Documentation/docs/assets/media/close-up.mp4` (12 s), nozzle over the up camera |
 | Build pictures | - | `Documentation/docs/assets/frame/`, `toolhead/`, `wiring/`, `panels/`, `reel-holder/`: the step images of the build guide |
-| **Render** | ![V3 render](../Documentation/docs/assets/render.jpg) | `Documentation/docs/assets/render.jpg`, made from `CAD/V3-Active/Master Assembly/F2026 Assembly.zip` (the STEP inside); it has no feeders, reel holder, belts or cables |
+| **Render, front** | ![V3 render, front](../Documentation/docs/assets/render-front.jpg) | `Documentation/docs/assets/render-front.jpg`, from the Fusion 360 model (2026-12-09), belts in red and blue; "How It Works" and CAD README |
+| **Render, from above** | ![V3 render](../Documentation/docs/assets/render.jpg) | `Documentation/docs/assets/render.jpg`, made from `CAD/V3-Active/Master Assembly/F2026 Assembly.zip` (the STEP inside); it has no feeders, reel holder, belts or cables |
 
 Sample camera images and report files from the acceptance runs are in
 [`Documentation/samples/`](../Documentation/samples).
