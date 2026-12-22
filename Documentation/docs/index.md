@@ -40,7 +40,7 @@ Made by students of the **Open Source Hardware Enterprise** at Michigan Technolo
 <figcaption>Placing parts on a test board at real speed.</figcaption>
 </figure>
 
-!!! info "Project state: complete (Fall 2026), released as V3.0"
+!!! info "Project state: complete (Fall 2026), released as V3.0.1"
     The physical design and the software are complete, and the machine meets its specifications
     with **0603 and 0805** parts, running whole jobs from the touchscreen (feeder, pick, camera
     check, place). Smaller parts (0402) and other packages need more testing, and the tape feeders

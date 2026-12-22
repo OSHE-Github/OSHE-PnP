@@ -1,6 +1,6 @@
 # Roadmap
 
-V3.0 is released and the team's work on it ended in December 2026. This page is for whoever continues
+V3.0.1 is released and the team's work on it ended in December 2026. This page is for whoever continues
 it: what is unsolved, and what we would do next.
 
 ## Open problems
