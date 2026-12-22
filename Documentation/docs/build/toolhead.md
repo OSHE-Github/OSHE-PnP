@@ -5,7 +5,8 @@ short belt on an MGN7 rail), the **rotation motor** (the NEMA 11 from the LumenP
 CP40 nozzle), the **down camera** and its two LEDs, and a lit logo. It mounts on the X carriage
 (the MGN12) through a printed `Block`, which also clamps the two CoreXY belts.
 
-The toolhead design is based on the [LumenPnP](https://www.opulo.io) toolhead by Opulo.
+The toolhead design is based on the [LumenPnP](https://www.opulo.io) toolhead by Opulo
+([licence](../project/contributing.md#third-party-work)).
 
 ![The finished toolhead](../assets/toolhead/toolhead-22.jpg){ width="300" }
 

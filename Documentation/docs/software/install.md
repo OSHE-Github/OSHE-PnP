@@ -125,8 +125,8 @@ cd ~/OSHE-PnP/Software/pnpvision
 ~/venv-pnp/bin/python -m pnpvision check-lens     # no moves: checks the lens calibration files
 ```
 
-(`requirements.txt` lists the packages: numpy, OpenCV (headless) and requests. A file with the
-exact versions the prototype runs is **Ongoing**.)
+(`requirements.txt` lists the packages: numpy, OpenCV (headless) and requests. The exact
+versions on our Pi weren't recorded; use the current ones, on Python 3.11 or newer.)
 
 ### Allow SD/USB job loading
 

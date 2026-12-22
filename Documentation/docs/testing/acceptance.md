@@ -4,7 +4,7 @@
 
 | | |
 |---|---|
-| Machine | V3 prototype, calibration of 2026-11-17, settings as committed on 2026-11-18 (`config.toml`, `printer.cfg`) |
+| Machine | the team's V3 machine, calibration of 2026-11-17, settings as committed on 2026-11-18 (`config.toml`, `printer.cfg`) |
 | Board | [Test PCB](test-pcb.md) (`Software/Slicer/tests/fixtures/Test PCB/`), top side, held in the PCB mounts |
 | Job | `jobs/Test PCB-top-0603.job.json`: 23 x 0603 resistors |
 | Parts | 0603 resistors on 8 mm paper tape in feeder F1 |

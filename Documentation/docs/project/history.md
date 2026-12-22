@@ -49,7 +49,7 @@ PushPull feeder was unreliable on 40 mm extrusion.
 | Jobs | hand-written macros | pnpslice from KiCad |
 | Interface | Mainsail | touchscreen Job page, SD/USB jobs |
 | Host | Raspberry Pi 5 | Raspberry Pi 4 (touchscreen compatibility) |
-| Result | 88 % picks | 97.9 % picks, ~511 CPH, ~0.08 mm |
+| Result | 88 % picks | 97.9 % picks, ~511 CPH (November settings), ~0.08 mm |
 
 ## Archived experiments
 

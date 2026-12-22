@@ -46,7 +46,7 @@ servos, stroke tuning, wiring checks) and
 | Job page says "pnp_hmi.cfg is not loaded" | `[include pnp_hmi.cfg]` missing in `printer.cfg` |
 | A button says "a job is running" | finish or stop the job first |
 | Job questions don't appear | use `PNP_CONTINUE` / `PNP_STOP` in the console; check `PNP_SCREEN_TEST` |
-| SD/USB: "no card found" | reader plugged in (through a hub: the Pi's ports are full), card inserted; FAT32 or exFAT |
+| SD/USB: "no card found" | reader plugged straight into the Pi ([free a port first](../operate/load-jobs.md#getting-a-free-usb-port)), card inserted; FAT32 or exFAT |
 | Logs | `Software/pnpvision/results/run_job_macro.log`, `pnp_cmd_macro.log`, `vision_home_macro.log` |
 
 ## Pi and software

@@ -24,7 +24,7 @@ Made by students of the **Open Source Hardware Enterprise** at Michigan Technolo
 </div>
 
 <div class="oshe-stats" markdown>
-<div><strong>~511</strong><span>parts per hour (best 527)</span></div>
+<div><strong>~511</strong><span>parts per hour (November runs, best 527)</span></div>
 <div><strong>97.9 %</strong><span>picks from tape (92 / 94)</span></div>
 <div><strong>0.08 mm</strong><span>mean placement error</span></div>
 <div><strong>331 / 331</strong><span>vision decisions correct</span></div>

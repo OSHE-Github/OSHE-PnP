@@ -4,7 +4,7 @@ Why V3 looks the way it does.
 
 | Decision | Why |
 |---|---|
-| **Start from an Ender 3** | cheap or free donor machines: extrusion, motors, belts and hardware for one build |
+| **Start from an Ender 3** | cheap or free donor machines: extrusion, motors, pulleys, the 24 V supply and hardware for one build (the belts are too short to reuse for X/Y) |
 | **CoreXY instead of roller X/Y** | both motors stay on the frame, so the moving head is light: higher speed and less wobble than V2's rollers |
 | **LumenPnP-style toolhead, CP40 tips** | a proven open design; standard, cheap, interchangeable tips |
 | **Compressor + venturi instead of a diaphragm pump** | stronger, steadier vacuum; the valve switches it in milliseconds |

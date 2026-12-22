@@ -22,8 +22,8 @@ disagrees with an older page in these docs, this page is newer.
 | Board alignment from pads (no fiducials) | reliable (`align-board`) |
 | Up-camera part check and correction | reliable for 0603 / 0805 on the N08 tip |
 | Placement accuracy | about 0.05 mm mean with F2 + F3 (Dec 11, 6 parts); 0.08 mm over the November acceptance runs |
-| Speed | about 511 parts per hour (November, 0603 from one feeder) |
-| Touchscreen jobs, SD / USB job loading, emergency stop | working |
+| Speed | about 511 parts per hour (November, 0603 from one feeder); the gentler December settings are slower and were never timed |
+| Touchscreen jobs, SD / USB job loading, emergency stop | working; loading from SD / USB needs [a free USB port](operate/load-jobs.md#getting-a-free-usb-port) |
 | Event log and reports (`pnpvision report`) | working |
 | Feeders F2 and F3 with 0805 / 0603 | working: 8 / 8 and 17 / 17 test picks on Dec 12, 6 / 6 placed on Dec 11 |
 | Feeder F1 | out of service (servo failed, unplugged 2026-12-14); before that it picked 0805 fine (17 / 17) but caused [camera drops](#1-cameras-disconnect-while-f1-is-working) |
@@ -101,7 +101,7 @@ servo or peel motor with F3's to see if the problem moves with the part.
 
 **Tried, didn't help:** a powered USB hub. In a blue (USB 3) port its USB 3 side disconnected
 every few seconds even with nothing on it; in a black (USB 2) port nothing behind it appeared at
-all. Not used.
+all. Not used; to load jobs from a card, [borrow a camera's port](operate/load-jobs.md#getting-a-free-usb-port).
 
 **Timing a drop.** The Pi's clock is wrong (no internet), but the logs still line up.
 `dmesg` (without `-T`) prints seconds since boot; `klippy.log` has a line
@@ -173,4 +173,7 @@ memory; VS Code Remote-SSH and big installs can freeze it).
    0402 again in F2.
 3. Feed while the head travels instead of waiting at the pick spot (faster cycles).
 4. Make the flip check a per-feeder setting (it is per package now).
-5. Finish the wiring diagram and the toolhead and belt guides ([Roadmap](project/roadmap.md)).
+5. Time a full run with the current settings: the 511 parts per hour figure is from November
+   ([Speed Settings](guides/speed.md)).
+6. Work through the rest of the [Roadmap](project/roadmap.md): the hardware emergency stop and the
+   45° rotation error are still open.
