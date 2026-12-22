@@ -8,6 +8,14 @@
 
 </div>
 
+<div align="center">
+
+![CAD render of the V3](../Documentation/docs/assets/render-front.jpg)
+
+*The CAD model, without the feeders, reel holder and cables. The two CoreXY belts are red and blue.*
+
+</div>
+
 This directory contains all mechanical design files for the OSHE Pick and Place project.
 
 Each subsystem is organized in the preceding folders. Various STL and STEP files are available here for the current version of the pick-and-place machine.

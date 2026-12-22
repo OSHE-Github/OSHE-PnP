@@ -13,6 +13,11 @@ feeders sit at the front, and two cameras tell the software exactly where everyt
 
 ## The parts of the machine
 
+<figure class="oshe-photo">
+<img src="../assets/render-front.jpg" alt="CAD render of the V3: black frame and staging plate, yellow accent parts, red and blue CoreXY belts, touchscreen on the right">
+<figcaption>CAD render without the feeders, reels and cables. The two CoreXY belts are shown in red and blue.</figcaption>
+</figure>
+
 | Subsystem | What it is |
 |---|---|
 | **Frame** | Ender 3 aluminum extrusion with 3D-printed legs and corners |
